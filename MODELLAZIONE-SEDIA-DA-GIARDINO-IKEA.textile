@@ -1,0 +1,142 @@
+h1. MODELLAZIONE SEDIA DA GIARDINO IKEA
+
+h2. GAMBE
+
+h6. Inizio la gamba destra modellando una box che segua la forma del bracciolo.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/GAMBE/1.JPG!
+
+Usando il modificatore Edit Poly creo due loop con Shift+R (Swift Loop) vicino alle facce più laterali, cancello le due facce sottostanti e  estrudo i bordi per creare le gambe col comando Shift+move e chiudo la base delle gambe col comando Cap.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/GAMBE/11.JPG!
+
+Creo due buchi rettangolari identici nella parte interna delle gambe cancellando la faccia creata da quattro loop e unisco i due bordi con Bridge.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/GAMBE/3.JPG!
+
+Modello due buchi per le viti in corrispondenza dell’asse per le viti e altri due ovoidali che ospitano la stessa forma estrusa di un altro componente con un buco al centro che permette alla vite di passare da una parte all’altra. 
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/GAMBE/5.JPG!
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/GAMBE/8.JPG!
+
+Creo altri buchi nell’angolo, il più alto attraversa l’oggetto da una parte all’altre.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/GAMBE/6.JPG!
+
+Applico il Crease agli spigoli dell’oggetto e accendo il Turbosmooth con tre iterazioni per smussare le forme dei buchi.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/GAMBE/9.JPG!
+
+Copio l’elemento come secondo Object e applico il modificatore Mirror rispetto all’asse Z per creare la gamba sinistra.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/GAMBE/10.JPG!
+
+
+h2. SEDUTA
+
+h6. Per la seduta parto da una box che modello seguendo le immagini di riferimento.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SEDUTA/1.JPG!
+
+Posiziono dei loop per creare le due bande laterali con Swift Loop e poi connetto i due loop interni 5 volte (Connect); in seguito moltiplico per due questi loop col comando Chamfer per creare le assi orizzontali.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SEDUTA/2.JPG!
+
+Cancello le facce più strette sopra e sotto così da creare le bande della seduta; collego i lati delle bande col comando Bridge.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SEDUTA/3.JPG!
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SEDUTA/4.JPG!
+
+Realizzo 4 buchi nella parte inferiore due davanti e due dietro.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SEDUTA/5.JPG!
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SEDUTA/6.JPG!
+
+Applico il Crease agli spigoli dell’oggetto e accendo il Turbosmooth con tre iterazioni per smussare le forme dei buchi.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SEDUTA/7.JPG!
+
+
+h2. SOTTOSEDUTA
+
+Inizio dalla parte dietro e parto da una Box che la inclino seguendo le immagini di riferimento.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/DAVANTI%20E%20DIETRO/1.JPG!
+
+Rrealizzo le estrusioni laterali (Extrude) segnando il confine con dei loop (Shift+R), tra cui al centro creo due buchi.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/DAVANTI%20E%20DIETRO/2.JPG!
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/DAVANTI%20E%20DIETRO/3.JPG!
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/DAVANTI%20E%20DIETRO/4.JPG!
+
+Estrudo la parte davanti (Extrude) del sottoseduta e creo altri quattro buchi sotto di essa.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/DAVANTI%20E%20DIETRO/5.JPG!
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/DAVANTI%20E%20DIETRO/6.JPG!
+
+Seleziono l’oggetto e lo copio (Shift+move) e applico Mirror rispetto all’asse X. Attivo il Turbosmooth dopo aver usato Crease per mantenere gli spigoli dell’oggetto.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/DAVANTI%20E%20DIETRO/7.JPG!
+
+
+h2. SCHIENALE
+
+h6. Parto da un Plane che segue la forma della parte superiore inclinata del lato dello schienale, aggiungo la parte sotto muovendo il bordo inferiore (Shift+move) e poi estrudo tutti i bordi per creare l’ingombro totale e faccio Bridge per chiudere la forma. 
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SCHIENALE/1.JPG!
+
+Col comando Connect creo 5 loop orizzontali che poi divido col comando Chamfer per realizzarne il doppio.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SCHIENALE/2.JPG!
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SCHIENALE/3.JPG!
+
+Elimino le facce più strette davanti e dietro e faccio Bridge tra i bordi delle assi. 
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SCHIENALE/4.JPG!
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SCHIENALE/5.JPG!
+
+Inclino la parte superiore della sedia col comando Move e Rotate. 
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SCHIENALE/6.JPG!
+
+Creo tre buchi laterali, li aggiusto col comando Crease e infine applico il Turbosmooth.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/PEZZI%20SEDIA/SCHIENALE/7.JPG!
+
+
+h2. VITE 113153
+
+h6. Parto da un cilindro su cui creo un buco che lo attraversa orizzontalmente (una volta creati i due buchi identici, unisco i bordi con Bridge).
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/Nuova%20cartella/Cattura.JPG!
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/Nuova%20cartella/3.JPG!
+
+Seleziono tutti i loop all’interno del buco e li connetto (Connect) con 12 loop. 
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/Nuova%20cartella/4.JPG!
+
+Seleziono le facce alternate all’interno del buco e le estrudo vero l’interno (Extrude).
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/Nuova%20cartella/5.JPG!
+
+Creo dei loop (Shift+R) che delimitino la forma della rientranza sulla testa del cilindro e cancello le facce.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/Nuova%20cartella/6.JPG!
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/Nuova%20cartella/7.JPG!
+
+Collego il bordo con Bridge, prima i due loop più corti davanti e dietro e poi quelli lunghi con la faccia appena creata.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/Nuova%20cartella/8.JPG!
+
+Attivo il Turbosmooth dopo aver usato Crease per mantenere gli spigoli dell’oggetto.
+
+!https://github.com/Camilla-Ferrari/labmod17_ex2/blob/master/img/tutorial/Nuova%20cartella/9.JPG!
